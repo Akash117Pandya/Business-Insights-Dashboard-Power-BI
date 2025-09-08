@@ -1,0 +1,44 @@
+📝 Problem Statement
+
+Title: Business Insights Dashboard
+
+Objective:
+To build an interactive dashboard that tracks overall business performance by monitoring key financial and operational KPIs. It should highlight revenue, profit, and customer trends, with breakdowns by product, region, and time. The dashboard enables leadership to detect growth opportunities and areas needing improvement.
+
+Stakeholders:
+
+Executives & Business Leaders
+
+Finance Teams
+
+Sales & Marketing Managers
+
+Operations Analysts
+
+Key Questions:
+
+What are the total revenue, profit, and sales trends?
+
+Which products and categories drive the most value?
+
+Which regions and customers contribute the most to business growth?
+
+What are the monthly, quarterly, and yearly growth patterns?
+
+How effective are discounts or promotions?
+
+KPIs:
+
+Total Revenue
+
+Total Profit
+
+Profit Margin %
+
+Sales Growth %
+
+Top Products by Revenue/Profit
+
+Regional Performance
+
+Customer Contribution
